@@ -2,7 +2,7 @@
 # mise has fish only as the Linux release build. On macOS, install fish with Homebrew.
 [tools]
 jq = "1.8.2"
-lefthook = "2.2.2"
+lefthook = "2.2.4"
 # A newer or older ShellCheck flags different things.
 shellcheck = "0.11.0"
 shfmt = "3.14.1"
