@@ -4,7 +4,7 @@ Tab completion for `nx` in fish, published as a fisher plugin. `README.md` descr
 
 ## Commands
 
-- `mise run check` runs `fish_indent --check` and `fish --no-execute` (once per file) on the fish files and ShellCheck (0.11.0, pinned) and shfmt on the Bash scripts. The pre-commit hook runs it together with `mise run test`.
+- `mise run check` runs `fish_indent --check` and `fish --no-execute` (once per file) on the fish files and ShellCheck (pinned in `mise.toml`) and shfmt on the Bash scripts. The pre-commit hook runs it together with `mise run test`.
 - `mise run test` runs `tests/*_test.fish` with `fish --no-config`; the tests use `complete -C`, the real completion engine, so no terminal is needed.
 - `mise run test:oldest` runs the same tests with fish 4.0.0 in a Debian container. Run it after a change to `functions/` or `completions/`, because CI runs it only at a release.
 - `mise run smoke` installs the plugin with fisher in a temporary `HOME` and completes in a new shell (needs network).
