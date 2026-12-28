@@ -7,7 +7,7 @@ lefthook = "2.3.3"
 shellcheck = "0.12.0"
 shfmt = "3.15.0"
 git-cliff = "2.14.2"
-"github:fish-shell/fish-shell" = { version = "4.9.3", os = ["linux"] }
+"github:fish-shell/fish-shell" = { version = "4.10.0", os = ["linux"] }
 
 [tasks.check]
 description = "Lint and format check: fish_indent, fish --no-execute, ShellCheck, shfmt"
